@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  /* フェルトテーブル風の背景 */
+  background-color: #1b3d26;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 5px, rgba(0,0,0,0.06) 5px, rgba(0,0,0,0.06) 6px),
+    repeating-linear-gradient(90deg, transparent, transparent 5px, rgba(0,0,0,0.06) 5px, rgba(0,0,0,0.06) 6px);
+}
+
+.safe-area-pb {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* 羊皮紙カード */
+.card {
+  background-color: #fdf6e3;
+  border: 2px solid #c9a84c;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.8);
+  border-radius: 1rem;
+}
+
+/* ゴールドテキストグラデーション */
+.gold-text {
+  background: linear-gradient(135deg, #c9a84c 0%, #f0d060 50%, #b8860b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ゴールドボタン */
+.btn-gold {
+  background: linear-gradient(180deg, #e8b84b 0%, #c4870a 100%);
+  box-shadow: 0 3px 0 #7a5200, 0 4px 8px rgba(0,0,0,0.4);
+  color: #1a0a00;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  transition: all 0.1s;
+}
+.btn-gold:active {
+  box-shadow: 0 1px 0 #7a5200, 0 2px 4px rgba(0,0,0,0.4);
+  transform: translateY(2px);
+}
+.btn-gold:disabled {
+  opacity: 0.5;
+  transform: none;
+  box-shadow: 0 3px 0 #7a5200;
+}
+
+/* 入力欄 */
+.input-parchment {
+  background-color: #fffbf0;
+  border: 1.5px solid #c9a84c;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: #1a0a00;
+  width: 100%;
+}
+.input-parchment:focus {
+  outline: none;
+  border-color: #e8b84b;
+  box-shadow: 0 0 0 3px rgba(200,160,50,0.2);
+}
+.input-parchment::placeholder {
+  color: #9d7d3a;
+  opacity: 0.7;
+}
